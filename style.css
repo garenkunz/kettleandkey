@@ -1,0 +1,14 @@
+:root{--paper:#F4EDE1;--ink:#382419;--pine:#24493A;--honey:#AA8648;--line:#DCCFBA}
+@media (prefers-color-scheme: dark){:root{--paper:#1E1A16;--ink:#EDE3D3;--pine:#8DBBA3;--honey:#D4B077;--line:#3A322A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Iowan Old Style",serif}
+main{max-width:680px;margin:0 auto;padding:40px 16px 64px}
+header{text-align:center;margin-bottom:32px}
+header img{width:96px;height:96px;border-radius:22px}
+h1{font-size:2rem;margin:.4em 0 .1em;color:var(--ink)}
+.sub{color:var(--honey);margin:0}
+h2{font-size:1.25rem;margin-top:2em;color:var(--pine);border-bottom:1px solid var(--line);padding-bottom:.25em}
+a{color:var(--pine)}
+nav{text-align:center;margin-top:40px;font-size:.95rem}
+nav a{margin:0 .6em}
+small{color:var(--honey)}
